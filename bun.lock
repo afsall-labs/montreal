@@ -17,7 +17,7 @@
         "prettier": "^3.5.0",
         "tsup": "^8.5.1",
         "turbo": "^2.4.1",
-        "typescript": "5.7.3",
+        "typescript": "6.0.2",
         "ultracite": "^4.1.18",
         "vitest": "^3.0.5",
       },
@@ -45,7 +45,7 @@
         "@types/react": "19.2.7",
         "@types/react-dom": "18.3.1",
         "concurrently": "^9.1.0",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "apps/app": {
@@ -77,7 +77,7 @@
         "@types/react-dom": "18.3.1",
         "@vitejs/plugin-react": "^4.3.3",
         "jsdom": "^25.0.1",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
         "vitest": "^2.1.4",
       },
     },
@@ -94,7 +94,7 @@
         "@repo/typescript-config": "workspace:*",
         "@types/node": "22.9.0",
         "@types/react": "19.2.7",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "apps/studio": {
@@ -141,7 +141,7 @@
         "@types/node": "22.9.0",
         "@types/react": "19.2.7",
         "@types/react-dom": "18.3.1",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/analytics": {
@@ -179,7 +179,7 @@
         "@types/node": "22.9.0",
         "@types/react": "19.2.7",
         "@types/react-dom": "^18.3.1",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/database": {
@@ -200,7 +200,7 @@
         "@types/ws": "^8.18.1",
         "bufferutil": "^4.0.8",
         "prisma": "5.22.0",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/design-system": {
@@ -268,7 +268,7 @@
         "autoprefixer": "^10.4.20",
         "postcss": "^8.4.49",
         "tailwindcss": "^3.4.14",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/email": {
@@ -286,7 +286,7 @@
         "@types/node": "22.9.0",
         "@types/react": "19.2.7",
         "@types/react-dom": "^18.3.1",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/env": {
@@ -299,7 +299,7 @@
       "devDependencies": {
         "@repo/typescript-config": "workspace:*",
         "@types/node": "22.9.0",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/feature-flags": {
@@ -313,7 +313,7 @@
       },
       "devDependencies": {
         "@repo/typescript-config": "workspace:*",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
       "peerDependencies": {
         "next": "15.0.1",
@@ -349,7 +349,7 @@
         "@types/node": "22.9.0",
         "@types/react": "19.2.7",
         "@types/react-dom": "^18.3.1",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/payments": {
@@ -361,7 +361,7 @@
       },
       "devDependencies": {
         "@repo/typescript-config": "workspace:*",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/security": {
@@ -373,7 +373,7 @@
       },
       "devDependencies": {
         "@repo/typescript-config": "workspace:*",
-        "typescript": "^5.6.3",
+        "typescript": "^6.0.2",
       },
     },
     "packages/seo": {
@@ -3088,7 +3088,7 @@
 
     "typeid-js": ["typeid-js@1.1.0", "", { "dependencies": { "uuid": "^10.0.0" } }, "sha512-SS0GEC0/0OJ06IvGEbqc6dVa5WwQN4mDq2UG9x2D7f+CD2X/b+p2xfEPNli0DO23lmeVl45bFt/bAOQa0GB4fg=="],
 
-    "typescript": ["typescript@5.7.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-84MVSjMEHP+FQRPy3pX9sTVV/INIex71s9TL2Gm5FG/WG1SqXeKyZ0k7/blY/4FdOzI12CBy1vGc4og/eus0fw=="],
+    "typescript": ["typescript@6.0.2", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-bGdAIrZ0wiGDo5l8c++HWtbaNCWTS4UTv7RaTH/ThVIgjkveJt83m74bBHMJkuCbslY8ixgLBVZJIOiQlQTjfQ=="],
 
     "typescript-memoize": ["typescript-memoize@1.1.1", "", {}, "sha512-GQ90TcKpIH4XxYTI2F98yEQYZgjNMOGPpOgdjIBhaLaWji5HPWlRnZ4AeA1hfBxtY7bCGDJsqDDHk/KaHOl5bA=="],
 
